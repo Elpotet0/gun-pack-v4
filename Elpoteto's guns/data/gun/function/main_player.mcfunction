@@ -1,0 +1,1 @@
+execute if entity @s[tag=shoot] run function gun:start

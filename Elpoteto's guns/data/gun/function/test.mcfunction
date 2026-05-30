@@ -1,0 +1,1 @@
+give @s minecraft:arrow[food={nutrition:0,saturation:0.0,eat_seconds:1000000,can_always_eat:true},minecraft:custom_data={gun1:true}]
